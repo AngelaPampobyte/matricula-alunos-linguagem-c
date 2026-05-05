@@ -1,11 +1,10 @@
 #include<iostream>
 using namespace std;
  class Aluno{
-
-private:
-    string Nome, matricula, mensalidade,Cpf, RA;
-    int AnoIngresso; 
-public:
+       private:
+              string Nome, matricula, mensalidade,Cpf, RA;
+              int AnoIngresso; 
+       public:
     Aluno()
     {
         RA="1234";
@@ -26,9 +25,8 @@ public:
             int tempo = 2024 - AnoIngresso;
             cout<<"Tempo de curso: "<<tempo<<" anos"<<endl;
             return tempo;
-        }
-        
-}
+        }       
+};
         main()
     {
         Aluno obj;
